@@ -70,21 +70,54 @@
 @media(min-width:851px) and (max-width:1050px){.js #main-nav.is-open{display:flex}}
 @media(max-width:600px){.product-photo>svg.gallery-crop{aspect-ratio:3/4}.work-material{font-size:10px}.work-card .price{font-size:14px}.collection-context>p{font-size:13px}.filters{gap:8px}.filters button{min-height:40px}.remembrance-request .button{max-width:100%}.review-grid{grid-template-columns:1fr}.review-title{font-size:24px}}
 
-.hero-spotlight{padding-bottom:0}
-.hero-spotlight .hero-main{display:block;height:auto;background:none}
-.hero-spotlight .hero-main img{height:auto;aspect-ratio:4/3;object-fit:contain;background:#272622}
-.hero-spotlight>.text-link{display:inline-flex;margin-top:12px}
-.workshop-section{padding-block:clamp(42px,8vw,95px)}
-.workshop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.workshop-card{margin:0;background:#f0ede6}
-.workshop-photo{display:block;background:#e4e0d7}
+
+@font-face {
+  font-family: Caveat;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("caveat-latin-600.woff2") format("woff2");
+}
+.hero-spotlight{padding-bottom:clamp(70px,9vw,120px)}
+.hero-spotlight .hero-main{display:block;height:auto;background:#272622;box-shadow:0 12px 32px #32221120}
+.hero-spotlight .hero-main img{height:auto;aspect-ratio:4/3;object-fit:contain}
+.hero-spotlight .hero-small{left:clamp(-8px,1vw,12px);bottom:18px;width:42%;max-width:245px;border-color:#fffdf8;background:#fffdf8;box-shadow:0 10px 24px #32221130}
+.hero-spotlight .hero-small img{object-position:center 42%}
+.hero-spotlight .hero-small span{font:600 clamp(17px,2.1vw,25px)/1.08 Caveat,"Segoe Print",cursive;padding:9px 3px 7px;color:#513b30}
+.values-strip a{color:inherit;text-underline-offset:4px}
+
+.workshop-section{padding-block:clamp(48px,8vw,95px)}
+.workshop-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:26px;padding:8px 18px 22px}
+.workshop-card{grid-column:span 4;margin:0;padding:10px 10px 0;background:#fffdf8;border:1px solid #e8dfd1;box-shadow:0 7px 20px #52381b20;transform:rotate(var(--tilt,0deg))}
+.workshop-card:nth-child(3n+1){--tilt:-2.7deg}
+.workshop-card:nth-child(3n+2){--tilt:1.9deg;margin-top:30px}
+.workshop-card:nth-child(3n+3){--tilt:-1.3deg;margin-top:9px}
+.workshop-featured .workshop-card:first-child{grid-column:span 5}
+.workshop-featured .workshop-card:nth-child(2){grid-column:span 3}
+.workshop-photo{display:block;background:#ece4d7}
 .workshop-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.workshop-card figcaption{padding:18px 20px}
-.workshop-card h3{margin:0 0 5px;font:normal 23px/1.2 var(--serif)}
-.workshop-card p{margin:0;color:var(--muted);font-size:14px}
-.workshop-card .text-link{margin-top:8px}
+.workshop-featured .workshop-card:nth-child(2) img{aspect-ratio:1/1}
+.workshop-card figcaption{padding:10px 9px 17px}
+.workshop-card h3{margin:0 0 4px;color:#5a3b2e;font:600 clamp(23px,2.6vw,34px)/1.04 Caveat,"Segoe Print",cursive}
+.workshop-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.workshop-card .text-link{margin-top:7px}
 .workshop-more{margin-top:25px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .workshop-more summary{cursor:pointer;padding:14px 0;font-weight:bold}
-.workshop-more[open] .workshop-grid{padding-bottom:24px}
-@media(max-width:850px){.workshop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
-@media(max-width:520px){.workshop-grid{grid-template-columns:1fr}.hero-spotlight{padding-left:0}}
+.workshop-more[open] .workshop-grid{padding-bottom:27px}
+.last-minute{padding-block:16px}
+#versand h3{margin:0 0 5px}
+@media(max-width:850px){
+  .workshop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .workshop-grid .workshop-card{grid-column:auto}
+}
+@media(max-width:600px){
+  .hero-spotlight{padding-bottom:clamp(75px,18vw,112px)}
+  .hero-spotlight .hero-small{left:0;bottom:15px;width:45%}
+  .hero-spotlight .image-label{font-size:14px}
+}
+@media(max-width:520px){
+  .workshop-grid{grid-template-columns:1fr;gap:23px;padding-inline:12px}
+  .workshop-grid .workshop-card{width:92%;margin-top:0}
+  .workshop-grid .workshop-card:nth-child(even){justify-self:end}
+  .workshop-featured .workshop-card:nth-child(2) img{aspect-ratio:4/3}
+}
