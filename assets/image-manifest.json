@@ -7,6 +7,14 @@
     "width": 1200,
     "height": 900
   },
+  "images/glas/weihnachtskugel-rakotzbruecke-kromlau.webp": {
+    "600": "assets/img/72dcab847dcf-600.webp",
+    "w600": 600,
+    "1200": "assets/img/72dcab847dcf-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
   "images/holz/brett-lieblingsfussballer.jpg": {
     "600": "assets/img/2c091c2d9f94-600.webp",
     "w600": 600,
@@ -566,14 +574,6 @@
     "w1200": 1200,
     "width": 1536,
     "height": 1152
-  },
-  "images/glas/weihnachtskugel-rakotzbruecke-kromlau.webp": {
-    "600": "assets/img/72dcab847dcf-600.webp",
-    "w600": 600,
-    "1200": "assets/img/72dcab847dcf-1200.webp",
-    "w1200": 1200,
-    "width": 1200,
-    "height": 900
   },
   "images/glas/rote-weihnachtskugel-mit-name.webp": {
     "600": "assets/img/3c63e0d1d730-600.webp",
