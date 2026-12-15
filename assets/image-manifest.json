@@ -175,6 +175,22 @@
     "width": 900,
     "height": 1200
   },
+  "images/werkstatt/kulturinsel-friedrichshain-laternen.webp": {
+    "600": "assets/img/9f039e46f9ad-600.webp",
+    "w600": 600,
+    "1200": "assets/img/9f039e46f9ad-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/kulturinsel-friedrichshain-montage.webp": {
+    "600": "assets/img/18f1ce03d706-600.webp",
+    "w600": 600,
+    "1200": "assets/img/18f1ce03d706-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
   "images/edelstahl/thermobecher-rosenmotiv.jpg": {
     "600": "assets/img/444511381095-600.webp",
     "w600": 450,
@@ -310,6 +326,14 @@
     "w1200": 900,
     "width": 1152,
     "height": 1536
+  },
+  "images/holz/schwibbogen-kulturinsel-friedrichshain.webp": {
+    "600": "assets/img/3b47be296568-600.webp",
+    "w600": 600,
+    "1200": "assets/img/3b47be296568-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
   },
   "images/edelstahl/thermobecher-kaffee-tee.webp": {
     "600": "assets/img/8cc8b2b8f828-600.webp",
