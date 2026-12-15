@@ -319,6 +319,14 @@
     "width": 1152,
     "height": 1536
   },
+  "images/holz/schwibbogen-springreiterin-pferd.jpg": {
+    "600": "assets/img/56c9f1293861-600.webp",
+    "w600": 600,
+    "1200": "assets/img/56c9f1293861-1200.webp",
+    "w1200": 1200,
+    "width": 1536,
+    "height": 1152
+  },
   "images/glas/laterne-familie.jpg": {
     "600": "assets/img/6e2569b97ebb-600.webp",
     "w600": 450,
