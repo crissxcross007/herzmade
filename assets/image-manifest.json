@@ -1,19 +1,11 @@
 {
-  "images/glas/laterne-lebensbaum.jpg": {
-    "600": "assets/img/4a1b8dd144b9-600.webp",
-    "w600": 450,
-    "1200": "assets/img/4a1b8dd144b9-1200.webp",
-    "w1200": 900,
-    "width": 1152,
-    "height": 1536
-  },
-  "images/glas/2025-12-1223-50-11078.jpg": {
-    "600": "assets/img/91f4d941bd09-600.webp",
-    "w600": 450,
-    "1200": "assets/img/91f4d941bd09-1200.webp",
-    "w1200": 900,
-    "width": 3024,
-    "height": 4032
+  "images/holz/schwibbogen-wolfshuegel-marbach.webp": {
+    "600": "assets/img/f6f094751e50-600.webp",
+    "w600": 600,
+    "1200": "assets/img/f6f094751e50-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
   },
   "images/holz/brett-lieblingsfussballer.jpg": {
     "600": "assets/img/2c091c2d9f94-600.webp",
@@ -70,6 +62,110 @@
     "w1200": 644,
     "width": 644,
     "height": 859
+  },
+  "images/werkstatt/werkbank-doebern.webp": {
+    "600": "assets/img/70624e42da9e-600.webp",
+    "w600": 600,
+    "1200": "assets/img/70624e42da9e-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/kulturinsel-friedrichshain-lasern.webp": {
+    "600": "assets/img/c887627efd6b-600.webp",
+    "w600": 600,
+    "1200": "assets/img/c887627efd6b-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/schwibbogen-holz-schleifen.webp": {
+    "600": "assets/img/55568d10bbd8-600.webp",
+    "w600": 600,
+    "1200": "assets/img/55568d10bbd8-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/schwibbogen-zusammenstecken.webp": {
+    "600": "assets/img/b0ce3f916084-600.webp",
+    "w600": 450,
+    "1200": "assets/img/b0ce3f916084-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/werkstatt/schwibbogen-holzleim.webp": {
+    "600": "assets/img/117311bcaee4-600.webp",
+    "w600": 450,
+    "1200": "assets/img/117311bcaee4-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/werkstatt/schwibbogen-sergen-detailmontage.webp": {
+    "600": "assets/img/dd5af2de1be7-600.webp",
+    "w600": 600,
+    "1200": "assets/img/dd5af2de1be7-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/schwibbogen-halbendorf-werkbank.webp": {
+    "600": "assets/img/b03b5ad31426-600.webp",
+    "w600": 450,
+    "1200": "assets/img/b03b5ad31426-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/werkstatt/mini-schwibbogen-licht-einbau.webp": {
+    "600": "assets/img/c180408c65e5-600.webp",
+    "w600": 600,
+    "1200": "assets/img/c180408c65e5-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/forster-geraetehaeuser-gravur-detail.webp": {
+    "600": "assets/img/34e2e8f68d24-600.webp",
+    "w600": 600,
+    "1200": "assets/img/34e2e8f68d24-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/rockstar-schwibbogen-lichttest.webp": {
+    "600": "assets/img/092534f95ebd-600.webp",
+    "w600": 450,
+    "1200": "assets/img/092534f95ebd-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/werkstatt/johanniter-schwibbogen-lichttest.webp": {
+    "600": "assets/img/512fde5278f0-600.webp",
+    "w600": 600,
+    "1200": "assets/img/512fde5278f0-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/werkstatt/jagdbogen-silhouetten-detail.webp": {
+    "600": "assets/img/d36bcaac7c95-600.webp",
+    "w600": 450,
+    "1200": "assets/img/d36bcaac7c95-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/werkstatt/thermoglas-logogravur-werkstatt.webp": {
+    "600": "assets/img/ad23e711b281-600.webp",
+    "w600": 450,
+    "1200": "assets/img/ad23e711b281-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
   },
   "images/glas/weihnachtskugel-fotogravur-gold-feuerwehr-kind.jpeg": {
     "600": "assets/img/086e9a094549-600.webp",
@@ -215,10 +311,154 @@
     "width": 1152,
     "height": 1536
   },
+  "images/edelstahl/thermobecher-kaffee-tee.webp": {
+    "600": "assets/img/8cc8b2b8f828-600.webp",
+    "w600": 600,
+    "1200": "assets/img/8cc8b2b8f828-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/edelstahl/thermoflasche-auf-kundenmaterial.webp": {
+    "600": "assets/img/4ea7458c277b-600.webp",
+    "w600": 450,
+    "1200": "assets/img/4ea7458c277b-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
   "images/glas/img5674.jpeg": {
     "600": "assets/img/8808fdd40afb-600.webp",
     "w600": 450,
     "1200": "assets/img/8808fdd40afb-1200.webp",
+    "w1200": 900,
+    "width": 3024,
+    "height": 4032
+  },
+  "images/glas/thermoglas-familienhunde-doebern.webp": {
+    "600": "assets/img/57724c95a1d9-600.webp",
+    "w600": 450,
+    "1200": "assets/img/57724c95a1d9-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/glas/trauerlicht-pusteblume.webp": {
+    "600": "assets/img/37443c2422d0-600.webp",
+    "w600": 450,
+    "1200": "assets/img/37443c2422d0-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/holz/hartholzbrettchen-prohav.webp": {
+    "600": "assets/img/4d9385b047d1-600.webp",
+    "w600": 450,
+    "1200": "assets/img/4d9385b047d1-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/holz/holzkugelstaender-sterne.webp": {
+    "600": "assets/img/e12f91a77364-600.webp",
+    "w600": 600,
+    "1200": "assets/img/e12f91a77364-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/jagd-schwibbogen-waidmannsheil.webp": {
+    "600": "assets/img/d8ba16629130-600.webp",
+    "w600": 600,
+    "1200": "assets/img/d8ba16629130-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/kirschholz-feuerwehr-geburtstag.webp": {
+    "600": "assets/img/5b8ffcb97f80-600.webp",
+    "w600": 450,
+    "1200": "assets/img/5b8ffcb97f80-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/holz/kugelstaender-tannenbaum.webp": {
+    "600": "assets/img/3c63e0d1d730-600.webp",
+    "w600": 450,
+    "1200": "assets/img/3c63e0d1d730-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
+  "images/holz/mini-schwibbogen-forst-mitte-sued.webp": {
+    "600": "assets/img/6c06b16f3075-600.webp",
+    "w600": 600,
+    "1200": "assets/img/6c06b16f3075-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/mini-schwibbogen-jugendfeuerwehr-senftenberg.webp": {
+    "600": "assets/img/e56a610d3f26-600.webp",
+    "w600": 600,
+    "1200": "assets/img/e56a610d3f26-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/mini-schwibbogen-landwirtschaft.webp": {
+    "600": "assets/img/73f504225f6d-600.webp",
+    "w600": 600,
+    "1200": "assets/img/73f504225f6d-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/mini-schwibbogen-rakotzbruecke.webp": {
+    "600": "assets/img/23546f1760cd-600.webp",
+    "w600": 600,
+    "1200": "assets/img/23546f1760cd-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/schwibbogen-bohsdorf-34-jahre.webp": {
+    "600": "assets/img/3f31dc82d2af-600.webp",
+    "w600": 600,
+    "1200": "assets/img/3f31dc82d2af-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/schwibbogen-feuerwehr-eulo.webp": {
+    "600": "assets/img/4886d2fc6e66-600.webp",
+    "w600": 600,
+    "1200": "assets/img/4886d2fc6e66-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/schwibbogen-halbendorf.webp": {
+    "600": "assets/img/59944e48ef94-600.webp",
+    "w600": 600,
+    "1200": "assets/img/59944e48ef94-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/holz/schwibbogen-kirchspiel-schleife.webp": {
+    "600": "assets/img/9895c06d3c4b-600.webp",
+    "w600": 600,
+    "1200": "assets/img/9895c06d3c4b-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/glas/2025-12-1223-50-11078.jpg": {
+    "600": "assets/img/91f4d941bd09-600.webp",
+    "w600": 450,
+    "1200": "assets/img/91f4d941bd09-1200.webp",
     "w1200": 900,
     "width": 3024,
     "height": 4032
@@ -327,6 +567,22 @@
     "width": 1536,
     "height": 1152
   },
+  "images/glas/weihnachtskugel-rakotzbruecke-kromlau.webp": {
+    "600": "assets/img/72dcab847dcf-600.webp",
+    "w600": 600,
+    "1200": "assets/img/72dcab847dcf-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
+  },
+  "images/glas/rote-weihnachtskugel-mit-name.webp": {
+    "600": "assets/img/3c63e0d1d730-600.webp",
+    "w600": 450,
+    "1200": "assets/img/3c63e0d1d730-1200.webp",
+    "w1200": 900,
+    "width": 900,
+    "height": 1200
+  },
   "images/glas/2025-11-2216-50-59948.jpg": {
     "600": "assets/img/53071594c51c-600.webp",
     "w600": 450,
@@ -359,6 +615,14 @@
     "width": 644,
     "height": 859
   },
+  "images/glas/weihnachtskugel-krankenschwester-weihnachtsmann.webp": {
+    "600": "assets/img/8152101dba5b-600.webp",
+    "w600": 330,
+    "1200": "assets/img/8152101dba5b-1200.webp",
+    "w1200": 330,
+    "width": 330,
+    "height": 410
+  },
   "images/glas/glas-hund-erinnerung.jpg": {
     "600": "assets/img/7ee71d12f7a9-600.webp",
     "w600": 450,
@@ -382,6 +646,14 @@
     "w1200": 1200,
     "width": 1536,
     "height": 1152
+  },
+  "images/glas/laterne-lebensbaum.jpg": {
+    "600": "assets/img/4a1b8dd144b9-600.webp",
+    "w600": 450,
+    "1200": "assets/img/4a1b8dd144b9-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
   },
   "images/holz/holzbrett-portraet.jpg": {
     "600": "assets/img/b75aedd1a0ea-600.webp",
