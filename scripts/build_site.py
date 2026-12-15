@@ -105,7 +105,7 @@ def page(filename, title, desc, content, active, lightbox=False):
     url = 'https://herzmade.de/'+('' if filename == 'index.html' else filename)
     robots = 'index,follow' if LIVE and filename not in {'zuordnung-pruefen.html','danke.html','work.html'} else 'noindex,follow'
     out = f'''<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261215b"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261215c"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
     (ROOT/filename).write_text(out.replace('↗', ARROW_SVG))
 
 def product_card(p):
@@ -134,7 +134,7 @@ def build_workshop_section():
     featured_indexes = (1, 2, 5)
     featured = ''.join(cards[index] for index in featured_indexes)
     details = ''.join(card for index, card in enumerate(cards) if index not in featured_indexes)
-    return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Hier siehst du, wie aus einzelnen Holzteilen ein Schwibbogen wird.</p></div><div class="workshop-grid">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
+    return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Hier siehst du, wie aus einzelnen Holzteilen ein Schwibbogen wird.</p></div><div class="workshop-grid workshop-featured">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
 
 
 def build_home():
