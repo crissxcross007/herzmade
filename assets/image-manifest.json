@@ -327,13 +327,13 @@
     "width": 1152,
     "height": 1536
   },
-  "images/holz/schwibbogen-kulturinsel-friedrichshain.webp": {
-    "600": "assets/img/3b47be296568-600.webp",
-    "w600": 600,
-    "1200": "assets/img/3b47be296568-1200.webp",
-    "w1200": 1200,
-    "width": 1200,
-    "height": 900
+  "images/holz/kulturinsel-friedrichshain-collage.webp": {
+    "600": "assets/img/199c9ec07367-600.webp",
+    "w600": 480,
+    "1200": "assets/img/199c9ec07367-1200.webp",
+    "w1200": 960,
+    "width": 1122,
+    "height": 1402
   },
   "images/edelstahl/thermobecher-kaffee-tee.webp": {
     "600": "assets/img/8cc8b2b8f828-600.webp",
