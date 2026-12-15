@@ -1,0 +1,15 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/schwibbogen-kirchspiel-schleife.webp",
+  "titel": "Schwibbogen „Kirchspiel Schleife“",
+  "alt": "Die Kirche von Schleife und das sorbische Christkind stehen zwischen Tannen auf zwei beleuchteten Hollebenen. Zwei kleine Weihnachtskugeln mit je 2 cm Durchmesser setzen rote und goldene Akzente.",
+  "anlaesse": [
+    "weihnachten"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65,
+  "preis_fest": "39,00",
+  "preishinweis": "38 cm breit."
+}

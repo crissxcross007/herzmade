@@ -1,0 +1,72 @@
+[
+  {
+    "bild": "/images/werkstatt/werkbank-doebern.webp",
+    "titel": "Unsere Werkbank in Döbern",
+    "text": "Am Rechner bereiten wir Motive vor und steuern den Laser. Auf der Werkbank bekommt jedes Stück seinen letzten Schliff."
+  },
+  {
+    "bild": "/images/werkstatt/kulturinsel-friedrichshain-lasern.webp",
+    "titel": "Die Kulturinsel im Laser",
+    "text": "Fenster für Fenster nimmt die alte Kulturinsel in Friedrichshain auf dem Sperrholz Gestalt an."
+  },
+  {
+    "bild": "/images/werkstatt/schwibbogen-holz-schleifen.webp",
+    "titel": "Kanten von Hand nachschleifen",
+    "text": "Levi schleift nach dem Lasern die Schmauchspuren vom Holz. Auch an den feinen Konturen des Jagdmotivs arbeitet er von Hand.",
+    "link": "holz.html#werk-holz-jagd-schwibbogen-waidmannsheil"
+  },
+  {
+    "bild": "/images/werkstatt/schwibbogen-zusammenstecken.webp",
+    "titel": "Schicht für Schicht",
+    "text": "An der Werkbank setzt Levi die Holzteile zusammen und prüft, ob die Steckverbindungen passen."
+  },
+  {
+    "bild": "/images/werkstatt/schwibbogen-holzleim.webp",
+    "titel": "Mit Pinsel und Holzleim",
+    "text": "Levi trägt Holzleim auf die Verbindungsstellen auf, bevor er die Teile des Feuerwehrbogens zusammenfügt."
+  },
+  {
+    "bild": "/images/werkstatt/schwibbogen-sergen-detailmontage.webp",
+    "titel": "Leiter, Laterne und Hydrant",
+    "text": "Levi und Lena setzen die kleinen Steckteile in den Feuerwehr-Schwibbogen ein."
+  },
+  {
+    "bild": "/images/werkstatt/schwibbogen-halbendorf-werkbank.webp",
+    "titel": "Halbendorf auf der Werkbank",
+    "text": "Klebeband hält die Rahmen fest, bis der Holzleim trocken ist. Der zwei Meter lange LED-Streifen ist schon ein Stück eingezogen.",
+    "link": "holz.html#werk-holz-schwibbogen-halbendorf"
+  },
+  {
+    "bild": "/images/werkstatt/mini-schwibbogen-licht-einbau.webp",
+    "titel": "Licht für die Mini-Schwibbögen",
+    "text": "Levi verdrillt die feinen Drähte der Lichterkette, führt sie durch die Halterungen und befestigt den USB-aufladbaren Akku im Sockel."
+  },
+  {
+    "bild": "/images/werkstatt/forster-geraetehaeuser-gravur-detail.webp",
+    "titel": "Fenster, Tore und feine Fassaden",
+    "text": "Im warmen Licht werden die gravierten Details der Forster Feuerwehrgerätehäuser sichtbar.",
+    "link": "holz.html#werk-holz-mini-schwibbogen-forst-mitte-sued"
+  },
+  {
+    "bild": "/images/werkstatt/rockstar-schwibbogen-lichttest.webp",
+    "titel": "Lichttest für den Schwibbogen „Rockstar“",
+    "text": "Das Holz ist geschliffen und verleimt. Beim Lichttest leuchtet die kleine Konzertbühne auf der Werkbank zum ersten Mal."
+  },
+  {
+    "bild": "/images/werkstatt/johanniter-schwibbogen-lichttest.webp",
+    "titel": "Blaulicht auf der Werkbank",
+    "text": "Beim 38 cm breiten Johanniter-Bogen testen wir die farbige Beleuchtung. Im fertigen Motiv kommen Rettungsdienst, Rettungshundestaffel und Drohnenteam auf drei Ebenen zusammen."
+  },
+  {
+    "bild": "/images/werkstatt/jagdbogen-silhouetten-detail.webp",
+    "titel": "Filigrane Silhouetten aus Holz",
+    "text": "Das Detail des Jagdbogens zeigt, wie das Licht durch die ausgeschnittenen Tannen, Zweige und Figuren fällt.",
+    "link": "holz.html#werk-holz-jagd-schwibbogen-waidmannsheil"
+  },
+  {
+    "bild": "/images/werkstatt/thermoglas-logogravur-werkstatt.webp",
+    "titel": "Vereinslogo auf klarem Glas",
+    "text": "Auf der Werkbank stehen Entwurf und fertiges Thermoglas nebeneinander. Das dunkle Vereinsmotiv entsteht mit Laser und Markierspray.",
+    "link": "glas.html#werk-glas-thermoglas-familienhunde-doebern"
+  }
+]

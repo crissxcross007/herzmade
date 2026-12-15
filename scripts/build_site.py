@@ -34,6 +34,7 @@ for key in MATERIALS:
 for item in CHRISTMAS.get('galerie') or []:
     item['_id'] = 'weihnachtskugel-' + hashlib.sha256(item['bild'].encode()).hexdigest()[:10]
     item.update(material='glas', produktart='weihnachtskugel', anlaesse=['weihnachten'], zuordnung_offen=False, preis_ab='9,90', preishinweis='8 cm Echtglas inklusive Gravur. Mit Foto- oder Grafikbearbeitung ab 14,90 €.', ideen_reihenfolge=100)
+DATA['glas']['galerie'] = [item for item in CHRISTMAS.get('galerie', []) if item.get('in_glas')] + DATA['glas']['galerie']
 IDEAS = sorted([w for w in WORKS + CHRISTMAS.get('galerie', []) if w.get('in_ideen') and w.get('anlaesse')], key=lambda w: (w.get('ideen_reihenfolge', 100), w['_id']))
 IMAGES = {}
 SCREENSHOT_CROPS = {'images/glas/weihnachtskugel-pferdemotiv.jpeg': (0, 296, 707, 944), 'images/glas/weihnachtskugel-pfote-name.jpeg': (0, 296, 707, 944), 'images/glas/weihnachtskugel-gaming-controller.jpeg': (0, 296, 707, 944), 'images/glas/weihnachtskugel-blumenmotiv.jpeg': (0, 296, 707, 944), 'images/glas/weihnachtskugel-wolfshain-tschernitz.jpeg': (0, 503, 707, 531), 'images/glas/weihnachtskugel-dackelmotiv.jpeg': (0, 190, 707, 1180), 'images/glas/weihnachtskugel-namensgravur.jpeg': (0, 296, 707, 944)}
@@ -104,7 +105,7 @@ def page(filename, title, desc, content, active, lightbox=False):
     url = 'https://herzmade.de/'+('' if filename == 'index.html' else filename)
     robots = 'index,follow' if LIVE and filename not in {'zuordnung-pruefen.html','danke.html','work.html'} else 'noindex,follow'
     out = f'''<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261020f"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261215"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
     (ROOT/filename).write_text(out.replace('↗', ARROW_SVG))
 
 def product_card(p):
@@ -120,6 +121,21 @@ def gallery_example(material, preferred):
             return {'bild': path, 'alt': item.get('alt') or item.get('titel') or f'Gravur auf {MATERIALS[material]}'}
     return {'bild': 'images/herzmade-social.jpg', 'alt': f'Herzmade – Gravuren auf {MATERIALS[material]}'}
 
+def build_workshop_section():
+    entries = json.loads((ROOT/'content/werkstatt.json').read_text())
+    cards = []
+    for entry in entries:
+        title = E(entry['titel'])
+        image_path = entry['bild']
+        photo = picture(image_path, entry['titel'])
+        large = optimize(image_path)['1200']
+        link = f'<a class="text-link" href="{E(entry["link"])}">Fertiges Werk ansehen ↗</a>' if entry.get('link') else ''
+        cards.append(f'<figure class="workshop-card"><a class="workshop-photo" href="{large}" data-lightbox data-caption="{title}" aria-label="{title} vergrößern">{photo}</a><figcaption><h3>{title}</h3><p>{E(entry["text"])}</p>{link}</figcaption></figure>')
+    featured = ''.join(cards[:3])
+    details = ''.join(cards[3:])
+    return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Hier siehst du, wie aus einzelnen Holzteilen ein Schwibbogen wird.</p></div><div class="workshop-grid">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
+
+
 def build_home():
     featured = {
         'papier': 'images/papier/papier-box-umschlag-schmetterling.jpg',
@@ -131,17 +147,17 @@ def build_home():
         'leder': 'images/leder/2025-12-1922-36-12195.jpg',
     }
     material_images = {key: gallery_example(key, path) for key, path in featured.items()}
-    hero_item = gallery_example('glas', 'images/glas/laterne-lebensbaum.jpg')
-    hero = picture(hero_item['bild'],hero_item['alt'],True)
-    small_item = gallery_example('glas', 'images/glas/2025-12-1223-50-11078.jpg')
-    small = picture(small_item['bild'],small_item['alt'])
+    spotlight_path = 'images/holz/schwibbogen-wolfshuegel-marbach.webp'
+    spotlight_link = 'holz.html#werk-holz-schwibbogen-wolfshuegel-marbach'
+    hero = picture(spotlight_path, 'Beleuchteter Holz-Schwibbogen mit Weinreben und Wolf für das Weingut Marbach in Jerischke', True)
     cards = ''.join(f'<a class="material-card" href="{key}.html"><div>{picture(material_images[key]["bild"],material_images[key]["alt"])}</div><h3>{label}<span aria-hidden="true">↗</span></h3></a>' for key,label in MATERIALS.items())
-    content = f'''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow">Gravuren & Geschenkideen aus Döbern</p><h1>Kein Geschenk<br>wie jedes.<br><em>Deins.</em></h1><p class="hero-lead">Ein Name. Ein besonderer Moment. Eine Erinnerung, die bleibt. Wir machen aus deiner Idee ein persönliches Einzelstück.</p><div class="hero-actions"><a class="button" href="geschenkideen.html">Geschenkideen entdecken <span aria-hidden="true">↗</span></a><a class="text-link" href="about.html">Das ist Herzmade</a></div><p class="hero-signoff">Mit Herz gemacht statt Barcode.</p></div><div class="hero-visual"><div class="hero-main">{hero}<span class="image-label">Ein Licht.<br>Deine persönliche Botschaft.</span></div><div class="hero-small">{small}<span>Für deine Lieblingsmenschen.</span></div></div></div></section>
+    content = f'''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow">Gravuren & Geschenkideen aus Döbern</p><h1>Kein Geschenk<br>wie jedes.<br><em>Deins.</em></h1><p class="hero-lead">Ein Name. Ein besonderer Moment. Eine Erinnerung, die bleibt. Wir machen aus deiner Idee ein persönliches Einzelstück.</p><div class="hero-actions"><a class="button" href="geschenkideen.html">Geschenkideen entdecken <span aria-hidden="true">↗</span></a><a class="text-link" href="about.html">Das ist Herzmade</a></div><p class="hero-signoff">Mit Herz gemacht statt Barcode.</p></div><div class="hero-visual hero-spotlight"><a class="hero-main" href="{spotlight_link}">{hero}</a><a class="text-link" href="{spotlight_link}">Schwibbogen „Marbachs Wolfshügel“ ↗</a></div></div></section>
     <div class="values-strip"><div class="wrap"><span>Individuell graviert</span><span>Material & Gravur inklusive</span><span>Persönlich aus der Lausitz</span></div></div>
     <section class="occasion-section wrap"><div class="section-heading"><div><p class="eyebrow">Weil jeder Moment anders ist</p><h2>Was möchtest du<br>in Erinnerung behalten?</h2></div><p>Zum Geburtstag, als Dankeschön oder für einen ganz besonderen Menschen: Hier beginnt deine Geschenkidee.</p></div><div class="occasion-links">{''.join(f'<a href="{occasion_url(key)}"><span>{E(label)}</span><span aria-hidden="true">↗</span></a>' for key,label in OCCASIONS.items())}</div></section>
     <section class="materials-section wrap" id="materialien"><div class="section-heading"><div><p class="eyebrow">Echte Materialien. Deine Geschichte.</p><h2>Mit Charakter gemacht.</h2></div><p>Natürliches Holz, kontrastreicher Schiefer oder edles Glas. Entdecke unsere Materialien und echten Arbeiten.</p></div><div class="materials-grid">{cards}</div></section>
+    {build_workshop_section()}
     <section class="about-band"><div class="wrap about-grid"><p class="eyebrow">Zwei Köpfe. Viele Ideen.</p><div><h2>Vater, Sohn<br>und ein Herzensprojekt.</h2><p>Wir sind Chris und Levi aus Döbern. Bei Herzmade verbinden wir Technik, Kreativität und unsere Freude an persönlichen Geschenken.</p><a class="text-link" href="about.html">Lerne uns kennen <span aria-hidden="true">↗</span></a></div></div></section>{cta()}'''
-    page('index.html','Herzmade – persönliche Geschenke & Gravuren aus Döbern','Individuelle Geschenkideen aus Holz, Glas, Schiefer und Edelstahl. Persönlich graviert von Chris und Levi aus Döbern in der Lausitz.',content,'home')
+    page('index.html','Personalisierte Geschenke & Lasergravur in Döbern | Herzmade','Schwibbögen aus Holz, gravierte Weihnachtskugeln, Gläser und Thermobecher mit Wunschmotiv. Individuell gefertigt in unserer Werkstatt in Döbern in der Lausitz.',content,'home',True)
 
 def work_price_label(work):
     fixed_price = work.get('preis_fest')
@@ -175,7 +191,7 @@ def build_gifts():
     filters = '<button type="button" data-filter="alle" aria-pressed="true">Alle Ideen</button>'+''.join(f'<button type="button" id="{key}" data-filter="{key}" aria-pressed="false">{E(label)}</button>' for key,label in OCCASIONS.items())
     gift_cta = cta().replace('<section class="process wrap"', '<section class="process wrap" data-gift-cta')
     content = f'''<section class="page-intro wrap"><p class="eyebrow" id="ideas-eyebrow">Echte Arbeiten. Persönliche Anlässe.</p><h1><span id="ideas-heading-main">Für deinen Anlass.</span><br><em id="ideas-heading-accent">Persönlich gestaltet.</em></h1><p id="ideas-intro">Entdecke Einzelstücke, die wir für besondere Anlässe und persönliche Erinnerungen gestaltet haben. Wähle deinen Anlass und lass dich von den passenden Arbeiten inspirieren.</p></section><section class="gift-collection wrap" aria-label="Persönliche Arbeiten nach Anlass"><div class="filters" role="group" aria-label="Nach Anlass filtern">{filters}</div><div class="collection-context"><h2 id="ideas-title">Echte Arbeiten als Inspiration.</h2><p id="ideas-context-text">Jedes gezeigte Werk ist dem tatsächlichen Anlass seines Auftrags zugeordnet.</p></div><aside class="occasion-note" data-only-filter="weihnachten" hidden><p>Entdecke noch mehr Motive, Namen und Fotogravuren in unserer eigenen Weihnachtskugel-Galerie.</p><a class="text-link" href="weihnachtsbaumkugeln.html#gallery">Alle Weihnachtskugeln ansehen ↗</a></aside><div class="collection-meta"><p id="gift-count" role="status" aria-live="polite">{len(ideas)} Beispiele</p><p>Ab-Preise gelten für die jeweils beschriebene Ausführung.<br>Bitte beachte Hinweise zu Größe, Sets, Verpackungen und Material.</p></div><div class="product-grid">{''.join(work_card(w) for w in ideas)}</div><p class="empty-results" id="empty-results" hidden>Für diesen Anlass ergänzen wir gerade passende Arbeiten. Erzähl uns gern von deinen Wünschen.</p><noscript><p>Alle Beispiele sind sichtbar. Die Auswahl nach Anlass ist mit JavaScript verfügbar. <a class="text-link" href="erinnern.html">Zur eigenen Seite für Erinnern & Gedenken</a></p></noscript></section>{gift_cta}{remembrance_cta()}'''
-    page('geschenkideen.html','Persönliche Ideen nach Anlass – echte Arbeiten | Herzmade','Persönliche Einzelstücke für Geburtstag, Hochzeit, Geburt, Dankeschön und Jubiläum sowie Erinnern und Gedenken. Passende Beispiele aus der Herzmade-Werkstatt.',content,'gifts',True)
+    page('geschenkideen.html','Personalisierte Geschenkideen nach Anlass | Herzmade','Persönliche Einzelstücke für Geburtstag, Hochzeit, Geburt, Dankeschön und Jubiläum sowie Erinnern und Gedenken. Passende Beispiele aus der Herzmade-Werkstatt.',content,'gifts',True)
 
 def clean(text):
     return re.sub('[\U0001F000-\U0001FAFF\u2600-\u27ff\ufe0f]', '', text).strip()
@@ -204,7 +220,11 @@ def build_materials():
             if mirror and mirror.get('preis_ab'):
                 prices += f'<div><span>Gravierter Spiegel inkl. flexiblem Holzrahmen</span><strong>ab {E(mirror["preis_ab"])} €</strong></div>'
             price_note = 'Inklusive Material und Gravur. Bei Glasmedaillen sind auch Band und Grafikerstellung enthalten.'
+        if key == 'edelstahl':
+            prices += '<div><span>Gravur auf mitgebrachter Thermoflasche</span><strong>ab 15,00 €</strong></div>'
+            price_note = 'Bei unseren Thermobecher-Angeboten sind Material und Gravur inklusive. Bei mitgebrachten Flaschen bezieht sich der Preis auf die Gravur.'
         if key == 'holz':
+            prices += '<div><span>Kugelständer aus Holz</span><strong>ab 5,00 €</strong></div>'
             arch = next((item for item in data.get('galerie') or [] if item['_id'] == 'holz-feuerwehr-schwibbogen-forst'), None)
             if arch and arch.get('preis_fest'):
                 prices += f'<div><span>Feuerwehr-Schwibbogen</span><strong>{work_price_label(arch)}</strong></div>'

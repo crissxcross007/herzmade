@@ -1,0 +1,15 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/mini-schwibbogen-landwirtschaft.webp",
+  "titel": "Mini-Schwibbogen „Landwirtschaft“",
+  "alt": "Traktor, Bagger und Anhänger auf einem gelaserten Holz-Schwibbogen nach Kundenwunsch. Eine Zweidraht-LED-Lichterkette beleuchtet die Szene.",
+  "anlaesse": [
+    "weihnachten"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65,
+  "preis_fest": "29,00",
+  "preishinweis": "29 cm breit."
+}

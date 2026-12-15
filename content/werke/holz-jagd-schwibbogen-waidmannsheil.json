@@ -1,0 +1,15 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/jagd-schwibbogen-waidmannsheil.webp",
+  "titel": "Jagd-Schwibbogen „Waidmannsheil“",
+  "alt": "Jäger, Hirsch und Wildschweine stehen als filigran ausgeschnittene Silhouetten zwischen Tannen und Eichenlaub. Die Gravur setzt Akzente am Rahmen und Sockel.",
+  "anlaesse": [
+    "weihnachten"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65,
+  "preis_fest": "49,00",
+  "preishinweis": "38 cm breit, 3 mm starkes Sperrholz, inklusive LED-Band."
+}

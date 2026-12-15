@@ -69,3 +69,22 @@
 [hidden]{display:none!important}
 @media(min-width:851px) and (max-width:1050px){.js #main-nav.is-open{display:flex}}
 @media(max-width:600px){.product-photo>svg.gallery-crop{aspect-ratio:3/4}.work-material{font-size:10px}.work-card .price{font-size:14px}.collection-context>p{font-size:13px}.filters{gap:8px}.filters button{min-height:40px}.remembrance-request .button{max-width:100%}.review-grid{grid-template-columns:1fr}.review-title{font-size:24px}}
+
+.hero-spotlight{padding-bottom:0}
+.hero-spotlight .hero-main{display:block;height:auto;background:none}
+.hero-spotlight .hero-main img{height:auto;aspect-ratio:4/3;object-fit:contain;background:#272622}
+.hero-spotlight>.text-link{display:inline-flex;margin-top:12px}
+.workshop-section{padding-block:clamp(42px,8vw,95px)}
+.workshop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.workshop-card{margin:0;background:#f0ede6}
+.workshop-photo{display:block;background:#e4e0d7}
+.workshop-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.workshop-card figcaption{padding:18px 20px}
+.workshop-card h3{margin:0 0 5px;font:normal 23px/1.2 var(--serif)}
+.workshop-card p{margin:0;color:var(--muted);font-size:14px}
+.workshop-card .text-link{margin-top:8px}
+.workshop-more{margin-top:25px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.workshop-more summary{cursor:pointer;padding:14px 0;font-weight:bold}
+.workshop-more[open] .workshop-grid{padding-bottom:24px}
+@media(max-width:850px){.workshop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media(max-width:520px){.workshop-grid{grid-template-columns:1fr}.hero-spotlight{padding-left:0}}

@@ -1,0 +1,15 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/holzkugelstaender-sterne.webp",
+  "titel": "Kugelständer mit ausgeschnittenen Sternen",
+  "alt": "Der gelaserte Holzständer hält eine rote Weihnachtskugel mit Rakotzbrücken-Gravur. Im Hintergrund steht der passende Mini-Schwibbogen aus Kromlau.",
+  "anlaesse": [
+    "weihnachten"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65,
+  "preis_ab": "5,00",
+  "preishinweis": "Preis für den Holzständer. Die Glaskugel ist separat erhältlich."
+}

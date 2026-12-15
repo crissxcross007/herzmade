@@ -1,0 +1,16 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/mini-schwibbogen-jugendfeuerwehr-senftenberg.webp",
+  "titel": "Ein Schwibbogen als Dankeschön aus Senftenberg",
+  "alt": "Ein brennendes Haus, ein Löschfahrzeug und ein persönliches Dankeschön. Die Jugendfeuerwehr Senftenberg überreichte den gravierten Holz-Schwibbogen bei ihrem Besuch der Berufsfeuerwehr Cottbus.",
+  "anlaesse": [
+    "weihnachten",
+    "danke"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65,
+  "preis_fest": "29,00",
+  "preishinweis": "29 cm breit, inklusive LED-Drahtlichterkette und USB-aufladbarem Akku."
+}

@@ -1,0 +1,13 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/mini-schwibbogen-forst-mitte-sued.webp",
+  "titel": "Mini-Schwibbogen mit zwei Forster Feuerwehrgerätehäusern",
+  "alt": "Links das historische Gerätehaus Mitte, rechts das neue Gerätehaus Süd. Eine LED-Drahtlichterkette mit USB-aufladbarem Akku beleuchtet beide Gebäude. Am Sockel steht „Freiwillige Feuerwehr Forst (Lausitz)“.",
+  "anlaesse": [
+    "weihnachten"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65
+}

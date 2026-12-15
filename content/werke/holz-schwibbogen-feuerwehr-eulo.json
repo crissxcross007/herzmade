@@ -1,0 +1,14 @@
+{
+  "material": "holz",
+  "produktart": "holzarbeit",
+  "bild": "/images/holz/schwibbogen-feuerwehr-eulo.webp",
+  "titel": "Schwibbogen „Feuerwehrgerätehaus Eulo“",
+  "alt": "Für die Ortswehr Eulo haben wir ihr historisches Gerätehaus als Schwibbogen umgesetzt. Der Schlauchturm zieht sich über zwei Ebenen. Durch die ausgeschnittenen Fenster fällt warmes Licht. Zur Weihnachtszeit steht der Bogen im Schaukasten der Ortswehr.",
+  "anlaesse": [
+    "weihnachten",
+    "firmen"
+  ],
+  "in_ideen": true,
+  "sortierung": -20,
+  "ideen_reihenfolge": 65
+}
