@@ -7,13 +7,13 @@
     "width": 1200,
     "height": 900
   },
-  "images/glas/weihnachtskugel-rakotzbruecke-kromlau.webp": {
-    "600": "assets/img/72dcab847dcf-600.webp",
-    "w600": 600,
-    "1200": "assets/img/72dcab847dcf-1200.webp",
-    "w1200": 1200,
-    "width": 1200,
-    "height": 900
+  "images/glas/weihnachtskugel-fotogravur-gold-feuerwehr-kind.jpeg": {
+    "600": "assets/img/086e9a094549-600.webp",
+    "w600": 450,
+    "1200": "assets/img/086e9a094549-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
   },
   "images/holz/brett-lieblingsfussballer.jpg": {
     "600": "assets/img/2c091c2d9f94-600.webp",
@@ -174,14 +174,6 @@
     "w1200": 900,
     "width": 900,
     "height": 1200
-  },
-  "images/glas/weihnachtskugel-fotogravur-gold-feuerwehr-kind.jpeg": {
-    "600": "assets/img/086e9a094549-600.webp",
-    "w600": 450,
-    "1200": "assets/img/086e9a094549-1200.webp",
-    "w1200": 900,
-    "width": 1152,
-    "height": 1536
   },
   "images/edelstahl/thermobecher-rosenmotiv.jpg": {
     "600": "assets/img/444511381095-600.webp",
@@ -574,6 +566,14 @@
     "w1200": 1200,
     "width": 1536,
     "height": 1152
+  },
+  "images/glas/weihnachtskugel-rakotzbruecke-kromlau.webp": {
+    "600": "assets/img/72dcab847dcf-600.webp",
+    "w600": 600,
+    "1200": "assets/img/72dcab847dcf-1200.webp",
+    "w1200": 1200,
+    "width": 1200,
+    "height": 900
   },
   "images/glas/rote-weihnachtskugel-mit-name.webp": {
     "600": "assets/img/3c63e0d1d730-600.webp",
