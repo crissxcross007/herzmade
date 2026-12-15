@@ -7,7 +7,8 @@
   {
     "bild": "/images/werkstatt/kulturinsel-friedrichshain-lasern.webp",
     "titel": "Die Kulturinsel im Laser",
-    "text": "Fenster für Fenster nimmt die alte Kulturinsel in Friedrichshain auf dem Sperrholz Gestalt an."
+    "text": "Fenster für Fenster nimmt die alte Kulturinsel in Friedrichshain auf dem Sperrholz Gestalt an.",
+    "link": "holz.html#werk-holz-schwibbogen-kulturinsel-friedrichshain"
   },
   {
     "bild": "/images/werkstatt/schwibbogen-holz-schleifen.webp",
@@ -68,5 +69,17 @@
     "titel": "Vereinslogo auf klarem Glas",
     "text": "Auf der Werkbank stehen Entwurf und fertiges Thermoglas nebeneinander. Das dunkle Vereinsmotiv entsteht mit Laser und Markierspray.",
     "link": "glas.html#werk-glas-thermoglas-familienhunde-doebern"
+  },
+  {
+    "bild": "/images/werkstatt/kulturinsel-friedrichshain-laternen.webp",
+    "titel": "Drei Ebenen für die Kulturinsel",
+    "text": "Zwischen Rückbogen und Winterszene stecken einzeln gelaserte Holzlaternen. Beim ersten Test leuchtet der LED-Streifen im Sockel schon.",
+    "link": "holz.html#werk-holz-schwibbogen-kulturinsel-friedrichshain"
+  },
+  {
+    "bild": "/images/werkstatt/kulturinsel-friedrichshain-montage.webp",
+    "titel": "Kreppband hält alles in Position",
+    "text": "Beim Zusammenbau halten wir die Holzteile mit gelbem Kreppband in Position, bis der Holzleim ausgehärtet ist.",
+    "link": "holz.html#werk-holz-schwibbogen-kulturinsel-friedrichshain"
   }
 ]
