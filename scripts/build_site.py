@@ -134,7 +134,7 @@ def build_workshop_section():
     featured_indexes = (1, 2, 5)
     featured = ''.join(cards[index] for index in featured_indexes)
     details = ''.join(card for index, card in enumerate(cards) if index not in featured_indexes)
-    return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Hier siehst du, wie aus einzelnen Holzteilen ein Schwibbogen wird.</p></div><div class="workshop-grid workshop-featured">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
+    return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Schau uns beim Gravieren und beim Zusammenbauen unserer Schwibbögen über die Schulter.</p></div><div class="workshop-grid workshop-featured">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
 
 
 def build_home():
