@@ -112,12 +112,12 @@
     "height": 1200
   },
   "images/werkstatt/prohav-holzgriffe-xtool.jpg": {
-    "600": "assets/img/c70cb57b1fa9-600.webp",
-    "w600": 600,
-    "1200": "assets/img/c70cb57b1fa9-1200.webp",
-    "w1200": 1200,
-    "width": 1536,
-    "height": 1152
+    "600": "assets/img/780d9018151f-600.webp",
+    "w600": 450,
+    "1200": "assets/img/780d9018151f-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
   },
   "images/werkstatt/schwibbogen-sergen-detailmontage.webp": {
     "600": "assets/img/dd5af2de1be7-600.webp",
@@ -320,12 +320,12 @@
     "height": 4032
   },
   "images/holz/messergriff-firmenlogo-prohav.jpg": {
-    "600": "assets/img/780d9018151f-600.webp",
-    "w600": 450,
-    "1200": "assets/img/780d9018151f-1200.webp",
-    "w1200": 900,
-    "width": 1152,
-    "height": 1536
+    "600": "assets/img/c70cb57b1fa9-600.webp",
+    "w600": 600,
+    "1200": "assets/img/c70cb57b1fa9-1200.webp",
+    "w1200": 1200,
+    "width": 1536,
+    "height": 1152
   },
   "images/glas/laterne-geburtstag.jpg": {
     "600": "assets/img/714f0c692e42-600.webp",
