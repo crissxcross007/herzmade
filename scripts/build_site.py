@@ -105,7 +105,7 @@ def page(filename, title, desc, content, active, lightbox=False):
     url = 'https://herzmade.de/'+('' if filename == 'index.html' else filename)
     robots = 'index,follow' if LIVE and filename not in {'zuordnung-pruefen.html','danke.html','work.html'} else 'noindex,follow'
     out = f'''<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261217r"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="{robots}"><meta name="theme-color" content="#eeeeeb"><title>{E(title)}</title><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="192x192" href="/favicon.png"><link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg"><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:image" content="https://herzmade.de/images/herzmade-social.jpg"><link rel="stylesheet" href="assets/site.css?v=20261217r"><script src="assets/site.js?v=20261020f" defer></script></head><body><a class="skip-link" href="#inhalt">Zum Inhalt</a>{navigation(active)}<main id="inhalt">{content}</main>{footer()}{dialog}</body></html>'''
     (ROOT/filename).write_text(out.replace('↗', ARROW_SVG))
 
 def product_card(p):
@@ -172,7 +172,7 @@ def build_home():
   <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Herzmade%20D%C3%B6bern&amp;query_place_id=ChIJAerFxskedC8Rv8xLo5C2mP0" target="_blank" rel="noopener noreferrer">Alle Bewertungen bei Google ansehen</a></div>
 </section>
     <section class="about-band"><div class="wrap about-grid"><p class="eyebrow">Zwei Köpfe. Viele Ideen.</p><div><h2>Vater, Sohn<br>und ein Herzensprojekt.</h2><p>Wir sind Chris und Levi aus Döbern. Bei Herzmade verbinden wir Technik, Kreativität und unsere Freude an persönlichen Geschenken.</p><a class="text-link" href="about.html">Lerne uns kennen <span aria-hidden="true">↗</span></a></div></div></section>{cta()}'''
-    page('index.html','Personalisierte Geschenke & Lasergravur in Döbern | Herzmade','Schwibbögen aus Holz, gravierte Weihnachtskugeln, Gläser und Thermobecher mit Wunschmotiv. Handgemacht in Döbern, auf Anfrage sorgfältig verpackt und versendet.',content,'home',True)
+    page('index.html','Herzmade – persönliche Geschenke und Gravuren aus der Lausitz','Schwibbögen aus Holz, gravierte Weihnachtskugeln, Gläser und Thermobecher mit Wunschmotiv. Handgemacht in Döbern, auf Anfrage sorgfältig verpackt und versendet.',content,'home',True)
 
 def work_price_label(work):
     fixed_price = work.get('preis_fest')
