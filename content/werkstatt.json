@@ -1,5 +1,21 @@
 [
   {
+    "bild": "/images/werkstatt/eishockey-halbmond-arena.webp",
+    "titel": "Die Fans sind schon da",
+    "text": "Die Eisarena Weißwasser liegt noch flach auf unserer Werkbank. Die Fans reißen schon die Arme hoch, und der kleine Puck liegt zwischen den Schlägern."
+  },
+  {
+    "bild": "/images/werkstatt/eishockey-halbmond-stellprobe.webp",
+    "titel": "Steht er schon?",
+    "text": "Zum ersten Mal steht unser Eishockey-Schwibbogen auf dem Sockel. Diesmal haben wir dem Holz die Form eines Halbmonds gegeben."
+  },
+  {
+    "bild": "/images/werkstatt/eishockey-halbmond-details.webp",
+    "titel": "Ast für Ast",
+    "text": "Die Zweige der Tanne setzen wir von Hand aufeinander. Zum Schluss kommen kleine LEDs dazu. Den Akku könnt ihr per USB aufladen.",
+    "collage": "images/werkstatt/eishockey-halbmond-collage.webp"
+  },
+  {
     "bild": "/images/werkstatt/werkbank-doebern.webp",
     "titel": "Unsere Werkbank in Döbern",
     "text": "Am Rechner bereiten wir Motive vor und steuern den Laser. Auf der Werkbank bekommt jedes Stück seinen letzten Schliff."

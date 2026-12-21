@@ -130,8 +130,10 @@ def build_workshop_section():
         photo = picture(image_path, entry['titel'])
         large = optimize(image_path)['1200']
         link = f'<a class="text-link" href="{E(entry["link"])}">Fertiges Werk ansehen ↗</a>' if entry.get('link') else ''
+        if entry.get('collage'):
+            link = f'<a class="text-link" href="{E(entry["collage"])}" data-lightbox data-caption="Eishockey im Halbmond">Zur Fotocollage ↗</a>'
         cards.append(f'<figure class="workshop-card"><a class="workshop-photo" href="{large}" data-lightbox data-caption="{title}" aria-label="{title} vergrößern">{photo}</a><figcaption><h3>{title}</h3><p>{E(entry["text"])}</p>{link}</figcaption></figure>')
-    featured_indexes = (1, 2, 5)
+    featured_indexes = (0, 1, 2)
     featured = ''.join(cards[index] for index in featured_indexes)
     details = ''.join(card for index, card in enumerate(cards) if index not in featured_indexes)
     return f"""<section class="workshop-section wrap" id="werkstatt" aria-labelledby="werkstatt-titel"><div class="section-heading"><div><p class="eyebrow">Mit Herz gemacht statt Barcode</p><h2 id="werkstatt-titel">Aus unserer Werkstatt.</h2></div><p>Bei uns in Döbern gehen Entwurf, Laser und Handarbeit zusammen. Schau uns beim Gravieren und beim Zusammenbauen unserer Schwibbögen über die Schulter.</p></div><div class="workshop-grid workshop-featured">{featured}</div><details class="workshop-more"><summary>Weitere Werkstattbilder</summary><div class="workshop-grid">{details}</div></details></section>"""
