@@ -15,7 +15,7 @@ ASSETS.mkdir(parents=True, exist_ok=True)
 E = lambda value: html.escape(str(value), quote=True)
 ARROW_SVG = "<svg class=\"ui-arrow\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 18 18 6M6 6h12v12\"/></svg>"
 MATERIALS = {'holz': 'Holz', 'glas': 'Glas', 'schiefer': 'Schiefer', 'edelstahl': 'Edelstahl', 'keramik': 'Keramik', 'leder': 'Leder', 'papier': 'Papier'}
-OCCASIONS = {'geburtstag': 'Geburtstag', 'paare': 'Hochzeit & Liebe', 'freundschaft': 'Freundschaft & Familie', 'danke': 'Danke & Abschied', 'ehrung': 'Jubiläum & Ehrung', 'geburt': 'Zur Geburt', 'firmen': 'Firmen & Vereine', 'ostern': 'Ostern', 'weihnachten': 'Weihnachten', 'gedenken': 'Erinnern & Gedenken'}
+OCCASIONS = {'geburtstag': 'Geburtstag', 'paare': 'Hochzeit & Liebe', 'freundschaft': 'Freundschaft & Familie', 'danke': 'Danke und Verabschiedung', 'ehrung': 'Jubiläum & Ehrung', 'geburt': 'Zur Geburt', 'firmen': 'Firmen & Vereine', 'ostern': 'Ostern', 'weihnachten': 'Weihnachten', 'gedenken': 'Erinnern & Gedenken'}
 DATA = {key: json.loads((ROOT/'content'/f'{key}.json').read_text()) for key in MATERIALS}
 PRODUCTS = json.loads((ROOT/'content/gifts.json').read_text())
 CHRISTMAS = json.loads((ROOT/'content/weihnachtsbaumkugeln.json').read_text())

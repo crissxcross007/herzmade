@@ -121,7 +121,7 @@ content:
       - name: freundschaft
         label: Freundschaft & Familie
       - name: danke
-        label: Danke & Abschied
+        label: Danke und Verabschiedung
       - name: ehrung
         label: Jubiläum & Ehrung
       - name: geburt
