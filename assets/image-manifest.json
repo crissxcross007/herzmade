@@ -223,13 +223,13 @@
     "width": 1200,
     "height": 900
   },
-  "images/werkstatt/eishockey-halbmond-collage.webp": {
-    "600": "assets/img/391023be9ce3-600.webp",
-    "w600": 600,
-    "1200": "assets/img/391023be9ce3-1200.webp",
-    "w1200": 1200,
-    "width": 1536,
-    "height": 1024
+  "images/holz/schwibbogen-eishockey-halbmond-led.webp": {
+    "600": "assets/img/400480ecebdd-600.webp",
+    "w600": 450,
+    "1200": "assets/img/400480ecebdd-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
   },
   "images/edelstahl/thermobecher-rosenmotiv.jpg": {
     "600": "assets/img/444511381095-600.webp",
