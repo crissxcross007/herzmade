@@ -102,7 +102,7 @@ document.documentElement.classList.add('js');
         image.after(preview);
       } else {
         image.src=item.href;
-        image.alt=item.querySelector('img').alt;
+        image.alt=item.querySelector('img')?.alt || item.dataset.caption || '';
       }
       caption.textContent=item.dataset.caption+' · '+(current+1)+' / '+gallery.length;
     };
