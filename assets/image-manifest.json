@@ -287,6 +287,14 @@
     "width": 3024,
     "height": 4032
   },
+  "images/holz/heissluftballon-blumenkorb.webp": {
+    "600": "assets/img/285097b51a62-600.webp",
+    "w600": 600,
+    "1200": "assets/img/285097b51a62-1200.webp",
+    "w1200": 1200,
+    "width": 1254,
+    "height": 1254
+  },
   "images/holz/heissluftballon-polterabend.jpg": {
     "600": "assets/img/9d8f0e9839c1-600.webp",
     "w600": 450,
