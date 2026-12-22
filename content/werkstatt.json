@@ -1,5 +1,21 @@
 [
   {
+    "bild": "/images/werkstatt/sandra-acryl.webp",
+    "titel": "Warum erst mal schwarz?",
+    "text": "Bevor wir Sandras Weinglas gravieren, streichen wir den Kelch mit schwarzer Acrylfarbe ein. Die dunkle Schicht nimmt das Licht unseres Lasers auf."
+  },
+  {
+    "bild": "/images/werkstatt/sandra-laser.webp",
+    "titel": "Immer schön drehen",
+    "text": "Auf der Drehvorrichtung dreht sich das Glas Stück für Stück unter dem Laser. Auf der schwarzen Farbe lassen sich die feinen Buchstaben schon gut erkennen."
+  },
+  {
+    "bild": "/images/werkstatt/sandra-klar.webp",
+    "titel": "Farbe weg, Gravur bleibt",
+    "text": "Wir waschen die Acrylfarbe ab und halten das klare Glas gegen das Licht. Jetzt sieht man die drei Füllstriche für Sandras Feierabend. Ganz oben steht „Frag nicht!“",
+    "link": "glas.html#werk-glas-weinglas-sandra"
+  },
+  {
     "bild": "/images/werkstatt/eishockey-halbmond-arena.webp",
     "titel": "Die Fans sind schon da",
     "text": "Die Eisarena Weißwasser liegt noch flach auf unserer Werkbank. Die Fans reißen schon die Arme hoch, und der kleine Puck liegt zwischen den Schlägern."
