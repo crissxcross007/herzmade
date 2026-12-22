@@ -130,8 +130,8 @@ def build_workshop_section():
         photo = picture(image_path, entry['titel'])
         large = optimize(image_path)['1200']
         link = f'<a class="text-link" href="{E(entry["link"])}">Fertiges Werk ansehen ↗</a>' if entry.get('link') else ''
-        if entry.get('collage'):
-            link = f'<a class="text-link" href="{E(entry["collage"])}" data-lightbox data-caption="Eishockey im Halbmond">Zur Fotocollage ↗</a>'
+        if entry.get('ergebnis'):
+            link = f'<a class="text-link" href="{E(entry["ergebnis"])}" data-lightbox data-caption="Eishockey im Halbmond">Beleuchteten Halbmond ansehen ↗</a>'
         cards.append(f'<figure class="workshop-card"><a class="workshop-photo" href="{large}" data-lightbox data-caption="{title}" aria-label="{title} vergrößern">{photo}</a><figcaption><h3>{title}</h3><p>{E(entry["text"])}</p>{link}</figcaption></figure>')
     featured_indexes = (0, 1, 2)
     featured = ''.join(cards[index] for index in featured_indexes)
