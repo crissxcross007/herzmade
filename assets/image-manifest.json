@@ -71,6 +71,30 @@
     "width": 644,
     "height": 859
   },
+  "images/werkstatt/sandra-acryl.webp": {
+    "600": "assets/img/0a1079b6a166-600.webp",
+    "w600": 450,
+    "1200": "assets/img/0a1079b6a166-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
+  },
+  "images/werkstatt/sandra-laser.webp": {
+    "600": "assets/img/4077d584abbf-600.webp",
+    "w600": 450,
+    "1200": "assets/img/4077d584abbf-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
+  },
+  "images/werkstatt/sandra-klar.webp": {
+    "600": "assets/img/353c82525a22-600.webp",
+    "w600": 450,
+    "1200": "assets/img/353c82525a22-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
+  },
   "images/werkstatt/eishockey-halbmond-arena.webp": {
     "600": "assets/img/e50a79714416-600.webp",
     "w600": 450,
@@ -222,6 +246,14 @@
     "w1200": 1200,
     "width": 1200,
     "height": 900
+  },
+  "images/glas/weinglas-sandra.webp": {
+    "600": "assets/img/9181b2f3caab-600.webp",
+    "w600": 480,
+    "1200": "assets/img/9181b2f3caab-1200.webp",
+    "w1200": 960,
+    "width": 1122,
+    "height": 1402
   },
   "images/holz/schwibbogen-eishockey-halbmond-led.webp": {
     "600": "assets/img/400480ecebdd-600.webp",
