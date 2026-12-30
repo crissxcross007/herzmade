@@ -239,6 +239,14 @@
     "width": 1200,
     "height": 900
   },
+  "images/holz/fotoaufsteller-lieblingsmomente.jpeg": {
+    "600": "assets/img/b188e0e1c533-600.webp",
+    "w600": 450,
+    "1200": "assets/img/b188e0e1c533-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
+  },
   "images/glas/weinglas-sandra.webp": {
     "600": "assets/img/9181b2f3caab-600.webp",
     "w600": 480,
