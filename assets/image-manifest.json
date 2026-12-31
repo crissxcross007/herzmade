@@ -263,6 +263,14 @@
     "width": 1152,
     "height": 1536
   },
+  "images/holz/schwibbogen-feuerwehr-halbmond.jpg": {
+    "600": "assets/img/164934527437-600.webp",
+    "w600": 450,
+    "1200": "assets/img/164934527437-1200.webp",
+    "w1200": 900,
+    "width": 1152,
+    "height": 1536
+  },
   "images/edelstahl/thermobecher-rosenmotiv.jpg": {
     "600": "assets/img/444511381095-600.webp",
     "w600": 450,
