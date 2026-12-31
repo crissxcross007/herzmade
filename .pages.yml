@@ -147,6 +147,10 @@ content:
   - name: preishinweis
     label: Was umfasst der Preis? Zum Beispiel Größe oder Material extra
     type: text
+  - name: preishinweis_ausblenden
+    label: Zusätzlichen Preishinweis bei dieser Geschenkidee ausblenden
+    type: boolean
+    default: false
   - name: sortierung
     label: Reihenfolge in der Materialgalerie
     type: number
